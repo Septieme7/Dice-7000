@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🎲 Dice 7000</title>
+    <link rel="stylesheet" href="assets/css/landing.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;800&display=swap" rel="stylesheet">
+    <link rel="apple-touch-icon" sizes="180x180" href="assets/icon/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="assets/icon/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="assets/icon/favicon-16x16.png">
+    <link rel="manifest" href="assets/manifest/site.webmanifest">
+</head>
+<body>
+    <!-- Background canvas pour les dés animés -->
+    <canvas id="bgCanvas"></canvas>
+
+    <header class="landing-header">
+        <h1>🎲 Dice 7000 🎲</h1>
+        <p>Lancez les dés et testez votre chance !</p>
+        <button id="playBtn">Jouer maintenant 🎮</button>
+    </header>
+
+    <section class="features">
+        <div class="feature">
+            <img src="assets/icon/dice.png" alt="Dé">
+            <h2>Lancer de dés animé</h2>
+            <p>Des animations réalistes pour chaque lancer de dés.</p>
+        </div>
+        <div class="feature">
+            <img src="assets/icon/sound.png" alt="Son">
+            <h2>Sons immersifs</h2>
+            <p>Chaque lancer a son propre effet sonore et vibration.</p>
+        </div>
+        <div class="feature">
+            <img src="assets/icon/score.png" alt="Score">
+            <h2>Scores et statistiques</h2>
+            <p>Suivez vos lancers et cumulez vos points facilement.</p>
+        </div>
+    </section>
+
+    <footer>
+        <p>©  2025  Dice  7000  |  By  Ben7  et  l' AI  quand  même ...<a href="https://septieme7.github.io/SoundBoard7/" target="_blank">SoundBoard</a></p>
+    </footer>
+
+<script src="assets/js/landing.js"></script>
+<script>
+    const playBtn = document.getElementById('playBtn');
+    playBtn.addEventListener('click', () => {
+        window.location.href = 'game.html';
+    });
+</script>
+</body>
+</html>

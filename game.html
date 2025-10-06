@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🎲 Jeu de Dés 🎲</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&display=swap" rel="stylesheet">
+    <link rel="apple-touch-icon" sizes="180x180" href="assets/icon/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="assets/icon/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="assets/icon/favicon-16x16.png">
+    <link rel="manifest" href="assets/manifest/site.webmanifest">
+</head>
+
+<body>
+    <div class="container">
+        <div class="header-section">
+            <div class="side-buttons">
+                <button id="fullscreenBtn" class="side-btn" title="Plein écran">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M7 14H5v5h5v-2H7v-3zm-2-4h2V7h3V5H5v5zm12 7h-3v2h5v-5h-2v3zM14 5v2h3v3h2V5h-5z"/>
+                    </svg>
+                </button>
+                <button id="soundboardBtn" class="side-btn" title="SoundBoard">🎵
+                    <!-- <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M3 9v6h4l5 5V4L7 9H3zm13.5 3c0-1.77-1.02-3.29-2.5-4.03v8.05c1.48-.73 2.5-2.25 2.5-4.02zM14 3.23v2.06c2.89.86 5 3.54 5 6.71s-2.11 5.85-5 6.71v2.06c4.01-.91 7-4.49 7-8.77s-2.99-7.86-7-8.77z"/>
+                    </svg> -->
+                </button>
+            </div>
+            <h1>Jeu de Dés</h1>
+        </div>
+
+        <div class="dice-controls">
+            <button id="addDiceBtn" class="control-btn add-btn" title="Ajouter un dé">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M19 13h-6v6h-2v-6H5v-2h6V5h2v6h6v2z"/>
+                </svg>
+                <span class="emoji-icon">🎲</span>
+            </button>
+            <span id="diceCount" class="dice-count">2 dés</span>
+            <button id="removeDiceBtn" class="control-btn remove-btn" title="Retirer un dé">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M19 13H5v-2h14v2z"/>
+                </svg>
+            <span class="emoji-icon">🎲</span>
+            </button>
+        </div>
+        
+        <div class="score-board">
+            <div class="score">
+                <span class="label">Total:</span>
+                <span id="total" class="value">0</span>
+            </div>
+            <div class="score">
+                <span class="label">Lancers:</span>
+                <span id="rolls" class="value">0</span>
+            </div>
+        </div>
+
+        <div id="diceContainer" class="dice-container">
+            <svg class="dice" data-dice="1" viewBox="0 0 200 200">
+                <defs>
+                    <filter id="shadow">
+                        <feGaussianBlur in="SourceAlpha" stdDeviation="3"/>
+                        <feOffset dx="2" dy="2" result="offsetblur"/>
+                        <feMerge>
+                            <feMergeNode/>
+                            <feMergeNode in="SourceGraphic"/>
+                        </feMerge>
+                    </filter>
+                </defs>
+                <g class="dice-face">
+                    <rect x="40" y="40" width="120" height="120" rx="15" fill="#ffffff" stroke="#333" stroke-width="3" filter="url(#shadow)"/>
+                    <g class="dots"></g>
+                </g>
+            </svg>
+
+            <svg class="dice" data-dice="2" viewBox="0 0 200 200">
+                <g class="dice-face">
+                    <rect x="40" y="40" width="120" height="120" rx="15" fill="#ffffff" stroke="#333" stroke-width="3" filter="url(#shadow)"/>
+                    <g class="dots"></g>
+                </g>
+            </svg>
+        </div>
+
+        <button id="rollBtn" class="roll-btn">Lancer dés</button>
+        <button id="resetBtn" class="reset-btn">Réinitialiser</button>
+    </div>
+
+    <script src="assets/js/script.js"></script>
+</body>
+</html>
